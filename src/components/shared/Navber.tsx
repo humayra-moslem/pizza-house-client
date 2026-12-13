@@ -242,7 +242,7 @@ export default function Navbar() {
           ) : (
             <>
               <Link
-                href="/login"
+                href="/sign-in"
                 className="px-4 py-2 text-sm font-bold text-[#55443D] transition hover:text-[#C9362B]"
               >
                 Sign In
@@ -324,7 +324,7 @@ export default function Navbar() {
             {!user && !isPending && (
               <div className="mt-4 grid grid-cols-2 gap-3">
                 <Link
-                  href="/login"
+                  href="/sign-in"
                   className="rounded-full border border-[#EADCCF] px-4 py-3 text-center text-sm font-bold text-[#55443D]"
                 >
                   Sign In
